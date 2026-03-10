@@ -199,7 +199,7 @@ export default function HomePage() {
         intro="Reach out for keynotes, panels, classroom talks, podcast interviews, and advocacy events."
       >
         <div className="booking-grid">
-          <form className="contact-form" onSubmit={(e) => e.preventDefault()}>
+          <form className="contact-form">
             <label htmlFor="name">Name</label>
             <input id="name" name="name" type="text" autoComplete="name" />
 
